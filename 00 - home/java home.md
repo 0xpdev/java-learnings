@@ -17,7 +17,6 @@
 - [[coding and experiments]]
 - [[bugs and debugging]]
 - [[interview questions]]
-- [[excalidraw diagrams]]
 - [[resources and references]]
 
 ## maps

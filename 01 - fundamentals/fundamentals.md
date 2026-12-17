@@ -14,7 +14,7 @@ back to [[java home]] · progress: [[java course index]]
 - [[lecture 07 - java conditional statements]]
 - [[lecture 08 - java loops and jump statements]]
 - [[lecture 09 - introduction to arrays]]
-- [[lecture 10 - introduction to strings]]
+- [[lecture 10 - How arrays work in java]]
 - [[lecture 11 - java functions deep dive]]
 
 ## your own notes in this folder

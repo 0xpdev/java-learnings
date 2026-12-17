@@ -2,10 +2,10 @@
 
 full title: Introduction to Arrays | Declaration, Initialization, Traversal | String Intro
 
-- [ ] lecture cleared
+- [x] lecture cleared
 
 section: [[fundamentals]] · index: [[java course index]]
-previous: [[lecture 08 - java loops and jump statements]] · next: [[lecture 10 - introduction to strings]]
+previous: [[lecture 08 - java loops and jump statements]] · next: [[lecture 10 - How arrays work in java]]
 
 ## notes
 
@@ -84,3 +84,6 @@ The number of rows is fixed, but the number of columns can vary for each row.
 
 ![[lecture 09 - introduction to arrays 2026-12-17 20.22.20.excalidraw]]
 
+### introduction to strings
+
+![[lecture 09 - introduction to strings 2026-12-17 20.42.39.excalidraw]]

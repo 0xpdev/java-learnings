@@ -5,7 +5,7 @@ full title: Java Functions Deep Dive | Recursion | Method Overloading
 - [ ] lecture cleared
 
 section: [[fundamentals]] · index: [[java course index]]
-previous: [[lecture 10 - introduction to strings]] · next: [[lecture 12 - object oriented programming in java]]
+previous: [[lecture 10 - How arrays work in java]] · next: [[lecture 12 - object oriented programming in java]]
 
 ## notes
 

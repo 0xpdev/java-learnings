@@ -19,8 +19,8 @@ lectures 01 to 11 · notes: [[fundamentals]]
 - [ ] [[lecture 06 - java operators]]
 - [ ] [[lecture 07 - java conditional statements]]
 - [ ] [[lecture 08 - java loops and jump statements]]
-- [ ] [[lecture 09 - introduction to arrays]]
-- [ ] [[lecture 10 - introduction to strings]]
+- [x] [[lecture 09 - introduction to arrays]]
+- [ ] [[lecture 10 - How arrays work in java]]
 - [ ] [[lecture 11 - java functions deep dive]]
 - [ ] **level 1 cleared** → rank: compiler cadet
 
