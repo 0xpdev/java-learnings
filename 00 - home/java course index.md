@@ -21,7 +21,7 @@ lectures 01 to 11 · notes: [[fundamentals]]
 - [ ] [[lecture 08 - java loops and jump statements]]
 - [x] [[lecture 09 - introduction to arrays]]
 - [x] [[lecture 10 - How arrays work in java]]
-- [ ] [[lecture 11 - java functions deep dive]]
+- [x] [[lecture 11 - java functions deep dive]]
 - [ ] **level 1 cleared** → rank: compiler cadet
 
 ## level 2 — oop
